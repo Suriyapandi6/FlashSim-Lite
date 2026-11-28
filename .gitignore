@@ -1,0 +1,6 @@
+bin/
+*.o
+*.out
+*.exe
+/outputs/gc-event-screening/gc-events.csv
+/outputs/gc-event-screening/multiseed/gc-events.csv
