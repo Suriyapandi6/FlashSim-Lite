@@ -4,3 +4,10 @@ bin/
 *.exe
 /outputs/gc-event-screening/gc-events.csv
 /outputs/gc-event-screening/multiseed/gc-events.csv
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Live simulator session data
+/dashboard/live-data/*.jsonl

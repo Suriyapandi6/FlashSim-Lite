@@ -1,0 +1,4 @@
+Basic deleted-data recovery tests passed
+Demonstrated: overwritten version recovered before erase;
+             same record unrecoverable after GC block erase.
+Verified: recovery calls leave normal mappings, page states, and WAF unchanged.

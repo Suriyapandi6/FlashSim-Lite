@@ -1,0 +1,3 @@
+policy,host_writes,flash_writes,gc_relocation_writes,gc_operations,block_erases,wear_leveling_writes,waf,mapping_errors
+Greedy,1000000,3349182,2349182,52076,52076,0,3.349182,0
+Cost-Benefit,1000000,3381935,2381935,52588,52588,0,3.381935,0

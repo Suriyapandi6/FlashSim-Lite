@@ -1,0 +1,9 @@
+gc_select_victim_test: PASS
+gc_watermark_test: PASS
+gc_event_observer_test: PASS
+gc_longrun: PASS
+workload_test: PASS
+wear_leveling_test: PASS
+recovery_test: PASS
+forensic_test: PASS
+gc_event_screen: COMPILED - NOT RUN (long experiment)
